@@ -2,7 +2,7 @@
 # Repack dari .deb upstream. Tidak memakai debtap dan tidak build dari source.
 
 pkgname=lastwave-bin
-pkgver=2.5.0
+pkgver=2.6.0
 pkgrel=1
 pkgdesc='Simple Desktop YouTube Music client with WinUI, Bit-Perfect playback, Automix, and Lossless addons (repack dari .deb resmi)'
 arch=('x86_64')
@@ -24,8 +24,8 @@ depends=(
 )
 options=('!strip' '!debug')
 noextract=("lastwave_${pkgver}_amd64.deb")
-source=("lastwave_2.5.0_amd64.deb::https://github.com/Clash-Projects/LastWave-Desktop/releases/download/v2.5.0/lastwave_2.5.0_amd64.deb")
-sha256sums=('dc4149fac2db1c109fd7980129da40852407bcf67b93a446f0d270b325516b5b')
+source=("lastwave_2.6.0_amd64.deb::https://github.com/Clash-Projects/LastWave-Desktop/releases/download/v2.6.0/lastwave_2.6.0_amd64.deb")
+sha256sums=('631f0602b25e63c43d7da936b628edd1cbdb57acf009019ce40cba52a314bcc6')
 
 _deb="lastwave_${pkgver}_amd64.deb"
 
